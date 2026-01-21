@@ -1,0 +1,9 @@
+package org.joonzis.mapper;
+
+import org.joonzis.domain.MemberVO;
+
+public interface MemberMapper {
+	public MemberVO read(String userId);
+	void insertMember(MemberVO vo);
+    void insertAuth(String userid);
+}

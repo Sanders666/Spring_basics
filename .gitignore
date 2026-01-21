@@ -1,0 +1,19 @@
+# 빌드 결과물
+target/
+
+# Eclipse 관련
+.settings/
+.classpath
+.project
+.springBeans
+
+# IntelliJ IDEA 관련 (혹시 같이 쓰신다면)
+.idea/
+*.iml
+
+# OS/환경별 불필요 파일
+.DS_Store
+Thumbs.db
+
+# 서버 관련 폴더 (개발 환경 전용이라면)
+servers/

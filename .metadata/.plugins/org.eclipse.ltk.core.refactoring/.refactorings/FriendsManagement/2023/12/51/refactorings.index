@@ -1,0 +1,4 @@
+1703138765005	Move 'lib' to 'WEB-INF'
+1703141525743	Rename type 'FriendMapper'
+1703141539191	Rename type 'FriendDAOImpl'
+1703252946105	Rename type 'FriendsServie'

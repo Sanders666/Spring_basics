@@ -1,0 +1,1312 @@
+
+12월 15, 2023 18:08:57.551 NEW SESSION
+12월 15, 2023 18:08:57.551 [18816:22628:1215/180857.549:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 15, 2023 18:16:36.286 [18920:22836:1215/181636.286:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 18, 2023 16:16:57.569 NEW SESSION
+12월 18, 2023 16:16:57.569 [29028:15816:1218/161657.566:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 18, 2023 17:14:07.62 [24980:13608:1218/171407.062:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 16:58:17.970 [45820:46056:1219/165817.967:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 19:03:42.635 [49620:44232:1219/190342.618:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 19:04:55.786 [39124:45540:1219/190455.786:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 19, 2023 22:57:21.262 NEW SESSION
+12월 19, 2023 22:57:21.262 [52364:52904:1219/225721.259:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 22:58:41.545 [50564:49792:1219/225841.544:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 22:59:45.236 [49216:48060:1219/225945.235:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 19, 2023 23:01:16.520 [45448:54320:1219/230116.520:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 24:30:35.621 [49984:37684:1220/003035.620:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 24:55:35.826 [50768:51880:1220/005535.816:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 01:02:20.159 [49132:46132:1220/010220.158:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 01:05:35.566 [45600:18440:1220/010535.565:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 01:06:09.562 [54692:54492:1220/010609.562:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 01:07:20.292 [51268:40592:1220/010720.291:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 09:31:58.586 [32784:30492:1220/093158.585:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 09:32:54.713 [56616:57528:1220/093254.713:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 09:35:12.392 [22632:49380:1220/093512.391:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 09:35:21.925 [57916:57684:1220/093521.924:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 09:35:28.634 [57956:55348:1220/093528.633:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 10:48:10.46 [59244:33352:1220/104810.045:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 10:57:36.367 [58680:28560:1220/105736.367:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 10:57:46.655 [49896:50500:1220/105746.655:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 10:58:09.561 [54168:44508:1220/105809.561:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 11:04:20.487 [56052:54432:1220/110420.486:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 11:45:12.201 [56984:59340:1220/114512.199:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 11:55:07.526 [59368:56700:1220/115507.526:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:01:40.736 [53012:57868:1220/120140.735:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:03:29.945 [58100:59288:1220/120329.945:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:04:00.193 [49792:58196:1220/120400.193:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:05:02.32 [41872:58076:1220/120502.032:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:41:33.521 [44460:58768:1220/124133.505:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 12:54:00.57 [53532:37804:1220/125400.050:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 16:56:30.333 [46716:50292:1220/165630.316:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 20, 2023 16:56:30.455 기존 브라우저 세션에서 여는 중입니다.
+12월 21, 2023 16:13:08.798 [61936:70976:1221/161308.786:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 21, 2023 16:59:46.213 [71480:71080:1221/165946.212:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 22, 2023 19:07:23.841 NEW SESSION
+12월 22, 2023 19:07:23.841 [19512:20852:1222/190723.839:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 22, 2023 19:10:16.859 [20380:22172:1222/191016.859:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 26, 2023 17:33:49.210 NEW SESSION
+12월 26, 2023 17:33:49.210 [5892:10776:1226/173349.210:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 28, 2023 11:19:50.949 NEW SESSION
+12월 28, 2023 11:19:50.949 [16916:16288:1228/111950.946:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 28, 2023 18:35:54.466 [27080:29216:1228/183554.464:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 28, 2023 18:48:49.49 [28272:26428:1228/184849.048:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 29, 2023 22:21:06.569 NEW SESSION
+12월 29, 2023 22:21:06.569 [16596:3456:1229/222106.553:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 30, 2023 18:22:38.357 NEW SESSION
+12월 30, 2023 18:22:38.357 [25468:23472:1230/182238.346:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 30, 2023 18:39:35.710 [25468:23472:1230/183935.710:ERROR:CONSOLE(355)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('chrome-untrusted://new-tab-page') does not match the recipient window's origin ('chrome://new-tab-page').", source: chrome://new-tab-page/shared.rollup.js (355)
+12월 30, 2023 18:54:53.317 [22988:32068:1230/185453.317:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 30, 2023 18:59:03.494 [30736:17700:1230/185903.494:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+12월 30, 2023 19:01:09.248 [7444:29728:1230/190109.247:ERROR:content_settings_pref.cc(311)] Invalid pattern strings: https://[*.]naver.com,,*
+
+12월 22, 2025 11:39:32.845 NEW SESSION
+12월 22, 2025 11:39:32.859 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 11:41:48.07 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 11:41:51.952 [20688:2772:1222/114151.951:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 11:41:51.998 [20688:2772:1222/114151.997:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 11:41:52.04 [20688:2772:1222/114152.004:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 11:41:52.05 [20688:2772:1222/114152.004:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 11:45:30.324 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 11:45:36.581 [11904:936:1222/114536.581:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 11:45:37.232 [11904:936:1222/114537.231:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 22, 2025 11:47:04.751 [11904:936:1222/114704.751:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 22, 2025 12:21:05.804 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:21:29.935 [23844:24096:1222/122129.935:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:21:32.479 [23844:24096:1222/122132.478:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 12:24:36.239 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:27:37.98 [22936:21840:1222/122737.098:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 22, 2025 12:29:23.945 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:39:32.518 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:39:57.689 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:40:51.397 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 12:40:54.252 [25196:23160:1222/124054.250:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:40:54.279 [25196:23160:1222/124054.278:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 12:41:30.717 [25196:23160:1222/124130.715:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 12:41:41.683 [25196:23160:1222/124141.682:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:42:23.434 [25196:23160:1222/124223.433:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 12:42:54.564 [25196:23160:1222/124254.564:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:45:02.858 [25196:23160:1222/124502.858:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 22, 2025 12:45:04.264 [25196:23160:1222/124504.264:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:47:59.667 [25196:23160:1222/124759.667:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 12:55:55.655 [25196:23160:1222/125555.654:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 22, 2025 13:10:10.109 [25196:23160:1222/131010.107:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 22, 2025 13:54:27.273 [25196:23160:1222/135427.272:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 22, 2025 13:54:30.316 [25196:23160:1222/135430.316:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 13:54:57.691 [25196:23160:1222/135457.690:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 13:55:58.151 [25196:23160:1222/135558.151:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 13:58:06.389 [25196:23160:1222/135806.389:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 14:01:39.595 [25196:23160:1222/140139.594:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 22, 2025 16:45:08.825 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 16:45:13.737 [40012:37420:1222/164513.737:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 16:45:13.738 [40012:37420:1222/164513.737:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 16:45:43.204 [40012:37420:1222/164543.203:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 22, 2025 16:46:42.882 [40012:37420:1222/164642.879:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 22, 2025 16:59:13.441 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 16:59:18.245 [38756:35036:1222/165918.244:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 22, 2025 16:59:18.260 [38756:35036:1222/165918.259:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 22, 2025 16:59:50.395 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 22, 2025 16:59:54.06 [20668:41028:1222/165954.005:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 22, 2025 17:17:45.491 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+12월 22, 2025 17:23:37.95 NEW SESSION
+12월 22, 2025 17:23:37.95 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+12월 24, 2025 10:20:34.500 NEW SESSION
+12월 24, 2025 10:20:34.500 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 10:20:46.846 [10408:10680:1224/102046.846:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 10:21:13.552 [10408:10680:1224/102113.551:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 10:21:22.919 [10408:10680:1224/102122.918:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 10:22:32.911 [10408:10680:1224/102232.911:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 24, 2025 10:22:45.02 [10408:10680:1224/102245.002:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 24, 2025 10:36:33.07 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 10:36:36.671 [10892:15812:1224/103636.670:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 10:36:36.689 [10892:15812:1224/103636.688:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 10:37:01.600 [10892:15812:1224/103701.599:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 24, 2025 10:38:01.100 [10892:15812:1224/103801.100:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 24, 2025 10:48:29.272 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 10:48:34.183 [12864:10772:1224/104834.182:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 10:48:58.980 [12864:10772:1224/104858.980:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 10:49:55.563 [12864:10772:1224/104955.563:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 24, 2025 10:55:21.731 [12864:10772:1224/105521.731:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+
+12월 24, 2025 11:45:12.201 NEW SESSION
+12월 24, 2025 11:45:12.201 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 11:45:17.232 [22532:21688:1224/114517.231:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 11:45:17.866 [22532:21688:1224/114517.865:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 11:45:44.790 [22532:21688:1224/114544.789:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 24, 2025 11:46:40.388 [22532:21688:1224/114640.388:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+
+12월 24, 2025 12:24:52.88 NEW SESSION
+12월 24, 2025 12:24:52.88 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:24:57.785 [19840:18652:1224/122457.785:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 12:24:58.63 [19840:18652:1224/122458.062:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 12:25:23.529 [19840:18652:1224/122523.528:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 12:25:39.715 [19840:26320:1224/122539.714:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+12월 24, 2025 12:26:06.593 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:26:33.653 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:29:50.282 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:29:54.679 [13480:4696:1224/122954.678:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 12:29:54.804 [13480:4696:1224/122954.804:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 12:35:02.148 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:35:43.621 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:37:33.673 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:37:37.539 [15184:29380:1224/123737.539:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 24, 2025 12:37:37.573 [15184:29380:1224/123737.572:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 12:52:31.629 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:52:39.956 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 12:52:43.398 [32260:32376:1224/125243.397:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 12:53:04.450 [32260:32376:1224/125304.450:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 12:54:00.315 [32260:32376:1224/125400.314:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 24, 2025 12:55:38.472 [32260:32376:1224/125538.471:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 24, 2025 13:02:59.819 [32260:32376:1224/130259.818:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 24, 2025 13:59:39.437 [32260:32376:1224/135939.437:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+
+12월 24, 2025 14:34:44.641 NEW SESSION
+12월 24, 2025 14:34:44.641 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 14:40:23.598 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+12월 24, 2025 15:37:25.580 NEW SESSION
+12월 24, 2025 15:37:25.580 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 24, 2025 15:37:31.414 [45240:45416:1224/153731.413:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 24, 2025 15:37:31.474 [45240:45416:1224/153731.473:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+
+12월 29, 2025 09:11:59.833 NEW SESSION
+12월 29, 2025 09:11:59.839 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 09:12:07.971 [12932:68916:1229/091207.971:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 09:12:08.00 [12932:68916:1229/091207.999:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 09:12:31.955 [12932:68916:1229/091231.954:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 09:13:31.305 [12932:68916:1229/091331.304:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 09:13:34.468 [12932:68916:1229/091334.467:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 09:14:58.885 [12932:68916:1229/091458.883:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 09:17:59.162 [12932:68916:1229/091759.147:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 10:44:31.684 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 10:47:36.878 [69504:64320:1229/104736.875:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 11:41:34.756 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 11:41:39.232 [64952:66552:1229/114139.230:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 11:41:39.249 [64952:66552:1229/114139.248:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 11:59:00.763 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:05:49.330 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:05:58.532 [69420:69904:1229/120558.532:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:05:58.580 [69420:69904:1229/120558.579:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 12:05:58.587 [69420:69904:1229/120558.587:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:05:58.588 [69420:69904:1229/120558.587:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:14:33.421 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:14:40.735 [66384:14540:1229/121440.733:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:15:07.913 [66384:14540:1229/121507.911:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:16:04.152 [66384:14540:1229/121604.152:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:17:43.190 [66384:14540:1229/121743.189:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:20:51.703 [66384:14540:1229/122051.702:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 12:23:47.777 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:23:55.225 [63164:70416:1229/122355.224:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:23:55.229 [63164:70416:1229/122355.229:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 12:24:19.206 [63164:70416:1229/122419.206:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:24:59.941 [63164:70416:1229/122459.939:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 12:25:24.88 [63164:70416:1229/122524.088:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 12:34:50.615 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:35:00.26 [67068:63748:1229/123500.026:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:35:00.44 [67068:63748:1229/123500.043:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 12:37:09.279 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 12:37:13.749 [66284:67844:1229/123713.748:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 12:37:13.759 [66284:67844:1229/123713.758:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 12:37:35.645 [66284:67844:1229/123735.644:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:38:32.91 [66284:67844:1229/123832.088:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 12:38:39.11 [66284:67844:1229/123839.009:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 12:40:16.300 [66284:67844:1229/124016.299:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 12:58:20.351 [66284:67844:1229/125820.307:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 13:28:29.923 [66284:67844:1229/132829.922:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 13:49:55.543 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 13:50:11.100 [70500:68928:1229/135011.100:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 13:50:11.154 [70500:68928:1229/135011.153:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 13:50:37.943 [70500:68928:1229/135037.943:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 29, 2025 13:51:21.50 [70500:68928:1229/135121.049:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 13:51:40.632 [70500:68928:1229/135140.631:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 14:05:04.564 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 14:05:16.762 [72488:67100:1229/140516.761:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 29, 2025 14:05:16.777 [72488:67100:1229/140516.776:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 29, 2025 14:05:41.186 [72488:67100:1229/140541.186:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 29, 2025 14:06:45.890 [72488:67100:1229/140645.888:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 29, 2025 16:59:49.439 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 29, 2025 17:02:09.741 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 09:27:14.876 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 09:27:20.949 [88008:91560:1230/092720.948:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 09:27:55.210 [88008:91560:1230/092755.209:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 09:28:44.743 [88008:91560:1230/092844.743:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 10:11:14.667 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 10:11:24.593 [91264:83196:1230/101124.592:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 10:11:24.862 [91264:83196:1230/101124.862:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 10:11:48.740 [91264:83196:1230/101148.739:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 10:12:43.418 [91264:83196:1230/101243.410:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 10:12:54.547 [91264:83196:1230/101254.546:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 10:25:20.699 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 10:25:46.812 [85308:93728:1230/102546.812:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 10:25:46.910 [85308:93728:1230/102546.910:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 10:26:10.353 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 10:26:26.762 [91380:91716:1230/102626.761:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 10:26:26.766 [91380:91716:1230/102626.766:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 10:27:17.643 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 10:27:36.496 [91944:85000:1230/102736.494:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 10:27:36.600 [91944:85000:1230/102736.599:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 10:28:00.788 [91944:85000:1230/102800.788:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 10:29:01.178 [91944:85000:1230/102901.178:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 10:29:25.295 [91944:85000:1230/102925.295:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 10:30:19.17 [91944:85000:1230/103019.017:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 10:44:01.64 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 10:44:14.146 [85000:84172:1230/104414.146:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 10:44:14.193 [85000:84172:1230/104414.193:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 10:44:39.141 [85000:84172:1230/104439.141:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 10:45:26.798 [85000:84172:1230/104526.797:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 10:45:55.581 [85000:84172:1230/104555.580:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 11:03:18.517 [85000:84172:1230/110318.454:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 11:03:18.622 [85000:84172:1230/110318.621:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:03:21.77 [85000:84172:1230/110321.076:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:03:26.446 [85000:84172:1230/110326.446:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:03:41.148 [85000:84172:1230/110341.147:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:03:45.75 [85000:84172:1230/110345.073:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:45:54.441 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 11:52:11.862 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 11:52:18.119 [75400:85168:1230/115218.119:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 11:52:18.397 [75400:85168:1230/115218.395:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 11:52:48.238 [75400:85168:1230/115248.238:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 11:52:57.560 [75400:85168:1230/115257.560:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 11:53:44.233 [75400:85168:1230/115344.233:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 12:02:49.641 [75400:85168:1230/120249.639:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 12:03:43.577 [75400:85168:1230/120343.577:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 12:03:55.514 [75400:85168:1230/120355.512:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:04:20.195 [75400:85168:1230/120420.195:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:05:06.692 [75400:85168:1230/120506.692:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:07:07.08 [75400:85168:1230/120707.005:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:10:30.596 [75400:85168:1230/121030.596:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:11:19.722 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:11:27.120 [90132:63184:1230/121127.120:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:11:28.360 [90132:63184:1230/121128.360:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:12:00.329 [90132:63184:1230/121200.328:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 12:12:00.528 [90132:63184:1230/121200.528:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:12:07.773 [90132:63184:1230/121207.771:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:12:17.490 [90132:63184:1230/121217.489:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:12:53.866 [90132:63184:1230/121253.864:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:13:02.410 [90132:63184:1230/121302.410:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:13:41.36 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:13:52.934 [94304:97912:1230/121352.934:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:13:52.936 [94304:97912:1230/121352.936:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:14:20.144 [94304:97912:1230/121420.143:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:15:04.947 [94304:97912:1230/121504.946:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:15:22.888 [94304:97912:1230/121522.886:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 12:16:34.215 [94304:97912:1230/121634.214:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:20:09.160 [94304:97912:1230/122009.151:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 12:28:21.973 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:28:28.942 [89600:96224:1230/122828.941:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:28:50.774 [89600:96224:1230/122850.772:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 12:30:37.40 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:30:41.852 [84808:90952:1230/123041.851:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:30:41.855 [84808:90952:1230/123041.853:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:31:04.829 [84808:90952:1230/123104.829:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 12:32:12.26 [84808:90952:1230/123212.026:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 12:33:11.942 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:33:32.846 [91480:83072:1230/123332.846:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:33:33.14 [91480:83072:1230/123333.014:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:33:56.58 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:34:31.880 [93328:94696:1230/123431.879:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 30, 2025 12:40:58.406 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:41:06.685 [96588:96904:1230/124106.683:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:41:37.376 [96588:96904:1230/124137.375:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:42:41.954 [96588:96904:1230/124241.954:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:44:07.697 [96588:96904:1230/124407.697:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:44:52.862 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 30, 2025 12:44:59.378 [62380:97644:1230/124459.377:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+12월 30, 2025 12:44:59.405 [62380:97644:1230/124459.405:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+12월 30, 2025 12:45:28.280 [62380:97644:1230/124528.279:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:46:19.795 [62380:97644:1230/124619.794:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:46:20.120 [62380:97644:1230/124620.119:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 12:48:00.589 [62380:97644:1230/124800.588:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:51:57.486 [62380:97644:1230/125157.451:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 12:59:06.379 [62380:97644:1230/125906.372:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 30, 2025 13:00:49.642 [62380:97644:1230/130049.628:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 13:45:38.71 [62380:97644:1230/134538.068:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+12월 30, 2025 13:45:39.494 [62380:97644:1230/134539.493:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+12월 30, 2025 13:47:03.855 [62380:97644:1230/134703.849:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 02, 2026 24:46:30.968 [138088:137232:0102/004630.965:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 24:46:31.387 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 24:51:44.222 [133388:133428:0102/005144.221:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 24:51:44.913 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 24:51:50.993 [133388:136548:0102/005150.992:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 24:53:17.04 [128956:134772:0102/005317.003:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 24:53:17.695 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 24:53:37.663 [128956:133260:0102/005337.662:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 24:55:04.760 [128956:136196:0102/005449.235:ERROR:components\system_cpu\cpu_probe_win.cc:120] PdhCollectQueryData failed: Error (0x13D) while retrieving error. (0x800007D5)
+1월 02, 2026 24:55:11.129 [128956:136196:0102/005502.133:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0xC0000BC6)
+1월 02, 2026 01:01:40.870 [133276:17024:0102/010140.869:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 01:01:41.825 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 01:04:25.931 [130644:122960:0102/010425.930:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 01:04:26.886 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 01:07:56.734 [137288:132868:0102/010756.734:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 01:07:57.129 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 14:31:10.926 [134360:91096:0102/143110.925:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 14:31:11.364 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 14:32:20.640 [128472:133520:0102/143220.639:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 14:32:21.359 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+1월 02, 2026 17:11:18.354 NEW SESSION
+1월 02, 2026 17:11:18.354 [15804:8376:0102/171118.350:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 17:11:18.677 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 17:11:23.646 [15804:15888:0102/171123.645:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 17:17:46.192 [15804:8376:0102/171746.190:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:17:46.191] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 02, 2026 20:21:54.805 [17076:14848:0102/202154.803:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:21:55.75 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:21:58.649 [17076:14672:0102/202158.648:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 02, 2026 20:22:53.789 [1460:16068:0102/202253.788:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:22:54.63 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:22:56.829 [1460:3988:0102/202256.828:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 20:32:51.841 [17440:14544:0102/203251.841:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:32:52.159 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:32:55.135 [17440:14580:0102/203255.135:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 02, 2026 20:33:17.446 [17440:14580:0102/203317.444:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 20:43:12.320 [4568:15564:0102/204312.315:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:43:12.763 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:43:45.927 [11776:17124:0102/204345.927:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:43:46.419 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:43:52.215 [11776:17136:0102/204352.214:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 02, 2026 20:53:36.835 [11356:17840:0102/205336.834:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 02, 2026 20:53:37.210 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 02, 2026 20:53:42.58 [11356:13276:0102/205342.057:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 03, 2026 16:34:20.979 NEW SESSION
+1월 03, 2026 16:34:20.979 [22300:20984:0103/163420.976:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 16:34:21.339 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 16:35:07.807 [14884:7088:0103/163507.806:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 16:35:08.66 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 16:35:11.896 [14884:21040:0103/163511.895:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 16:45:47.400 [14884:21040:0103/164547.398:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 03, 2026 16:45:58.671 [14884:21040:0103/164558.671:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 03, 2026 16:45:59.54 [14884:7088:0103/164559.054:ERROR:components\device_event_log\device_event_log_impl.cc:198] [16:45:59.053] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 03, 2026 17:10:09.987 [14884:7088:0103/171009.986:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:10:09.985] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 03, 2026 17:46:56.457 [19588:10196:0103/174656.457:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 17:46:56.850 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 17:47:00.699 [19588:19784:0103/174700.697:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 17:54:55.706 [19588:10196:0103/175455.706:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:54:55.706] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 03, 2026 19:59:04.42 [2388:22444:0103/195904.028:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 19:59:04.351 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 19:59:07.692 [2388:13956:0103/195907.691:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 20:11:03.808 [14124:3780:0103/201103.807:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:11:04.300 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:11:24.43 [14124:5524:0103/201124.043:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 20:12:36.389 [2832:15492:0103/201236.389:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:12:36.906 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:12:44.494 [2832:6948:0103/201244.493:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 03, 2026 20:14:18.207 [10332:18816:0103/201418.207:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:14:18.472 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:14:26.500 [10332:16136:0103/201426.499:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 20:24:56.179 [21896:7880:0103/202456.178:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:24:56.455 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:25:03.665 [21896:22376:0103/202503.663:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 20:26:53.960 [19624:20760:0103/202653.959:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:26:54.251 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:27:19.933 [19624:22224:0103/202719.932:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 03, 2026 20:30:35.389 [22248:20900:0103/203035.389:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 03, 2026 20:30:35.924 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 03, 2026 20:30:40.140 [22248:20424:0103/203040.139:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 24:59:19.964 [6112:18684:0104/005919.943:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 24:59:20.898 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 24:59:45.292 [6112:22036:0104/005945.290:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 01:05:27.34 [16416:15416:0104/010527.028:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 01:05:27.588 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 01:05:55.700 [16416:18904:0104/010555.699:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 01:08:25.869 [3060:22860:0104/010825.867:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 01:08:26.253 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 01:08:33.415 [3060:6600:0104/010833.413:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 01:08:59.651 [3060:6600:0104/010859.650:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 01:10:57.194 [16200:14728:0104/011057.192:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 01:10:58.18 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 01:11:11.793 [16200:22688:0104/011111.793:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 01:37:08.43 [16200:14728:0104/013708.011:ERROR:components\device_event_log\device_event_log_impl.cc:198] [01:37:07.996] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 04, 2026 01:41:08.948 [17288:22720:0104/014108.947:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 01:41:09.590 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 01:41:20.762 [17288:23472:0104/014120.762:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 01:53:35.58 [7460:19200:0104/015335.057:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 01:53:35.413 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 01:53:43.210 [7460:22892:0104/015343.209:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 02:05:52.992 [7460:22892:0104/020552.990:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 04, 2026 02:07:48.522 [7460:22892:0104/020748.522:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 04, 2026 02:07:49.61 [7460:22892:0104/020749.061:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 04, 2026 02:15:51.73 [15052:5740:0104/021551.072:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 02:15:52.224 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 02:16:12.923 [15052:18680:0104/021612.921:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 02:25:30.695 [18160:23100:0104/022530.694:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 02:25:30.983 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 02:25:34.600 [18160:6368:0104/022534.597:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 02:25:56.43 [18160:6368:0104/022556.043:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 02:26:52.593 [18160:6368:0104/022652.592:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 02:28:20.846 [18160:6368:0104/022820.840:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 02:31:09.270 [15424:19988:0104/023109.269:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 02:31:09.550 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 02:31:14.365 [15424:10244:0104/023114.365:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 03:01:17.840 [19380:19268:0104/030117.839:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 03:01:18.547 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 03:01:30.22 [19380:20604:0104/030130.022:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 03:10:44.398 [23184:1704:0104/031044.398:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 03:10:45.88 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 03:11:22.354 [23184:21820:0104/031122.353:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 03:11:49.498 [23184:21820:0104/031149.497:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 03:26:58.505 [23804:7116:0104/032658.503:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 03:26:58.833 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 03:27:03.847 [23804:24512:0104/032703.846:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 03:27:32.725 [23804:24512:0104/032732.724:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 03:28:18.142 [23804:24512:0104/032818.141:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 16:14:26.739 [24620:18180:0104/161426.735:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 16:14:27.189 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 16:14:33.526 [24620:24656:0104/161433.525:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 16:14:55.781 [24620:24656:0104/161455.780:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 16:15:38.211 [24620:24656:0104/161538.210:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 17:11:28.860 [24620:24656:0104/171128.852:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 04, 2026 17:14:54.110 [24620:24656:0104/171454.109:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 04, 2026 17:14:54.481 [24620:18180:0104/171454.479:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:14:54.480] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 04, 2026 17:31:06.662 [10244:18092:0104/173106.661:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 17:31:07.231 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 17:31:14.754 [10244:5976:0104/173114.753:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 17:31:36.980 [10244:5976:0104/173136.980:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 17:32:22.938 [10244:5976:0104/173222.936:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 17:34:16.471 [10244:5976:0104/173416.471:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 17:41:27.283 [19584:6696:0104/174127.282:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 17:41:27.669 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 17:41:33.956 [19584:19168:0104/174133.955:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 17:53:08.89 [21944:14220:0104/175308.088:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 17:53:08.431 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 17:53:25.369 [21944:11176:0104/175325.368:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 17:53:52.645 [21944:11176:0104/175352.643:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 17:54:47.46 [21944:11176:0104/175447.045:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 18:03:39.831 [16060:9812:0104/180339.830:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 18:03:40.95 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 18:03:43.516 [16060:10236:0104/180343.516:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 18:04:07.846 [16060:10236:0104/180407.846:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 04, 2026 19:59:45.797 NEW SESSION
+1월 04, 2026 19:59:45.797 [20476:22664:0104/195945.794:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 19:59:46.371 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 19:59:53.936 [20476:23188:0104/195953.934:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 20:00:15.18 [20476:23188:0104/200015.017:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 20:00:55.904 [20476:23188:0104/200055.903:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 04, 2026 20:01:23.186 [22004:15492:0104/200123.186:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 04, 2026 20:01:23.528 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 04, 2026 20:01:30.372 [22004:11336:0104/200130.372:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 20:01:53.41 [22004:11336:0104/200153.040:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 04, 2026 20:02:42.167 [22004:11336:0104/200242.166:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 05, 2026 11:11:21.63 NEW SESSION
+1월 05, 2026 11:11:21.63 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 11:19:25.601 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 11:19:34.295 [17924:16656:0105/111934.294:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 11:20:04.374 [17924:16656:0105/112004.374:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 11:20:49.15 [17924:16656:0105/112049.015:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 13:14:27.658 [17924:16656:0105/131427.635:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 14:03:25.262 [17924:16656:0105/140325.260:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:473] Timed out waiting for GCM Protocol buffer.
+1월 05, 2026 14:03:25.297 [17924:16656:0105/140325.261:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -7
+1월 05, 2026 14:34:28.839 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 14:34:36.11 [5184:10648:0105/143436.010:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 14:34:39.501 [5184:10648:0105/143439.500:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 14:34:40.611 [5184:10648:0105/143440.611:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 14:34:41.21 [5184:10648:0105/143441.021:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 14:35:02.480 [5184:10648:0105/143502.480:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 14:36:08.527 [5184:10648:0105/143608.525:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 14:36:28.151 [5184:10648:0105/143628.150:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 14:36:42.81 [5184:10648:0105/143642.079:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 14:37:15.337 [5184:10648:0105/143715.336:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 14:38:10.242 [5184:10648:0105/143810.241:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 14:41:54.645 [5184:10648:0105/144154.643:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 14:44:19.234 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 14:45:14.172 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 14:45:19.840 [15484:14412:0105/144519.840:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 14:45:21.101 [15484:14412:0105/144521.100:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 14:45:50.92 [15484:14412:0105/144550.090:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 14:46:36.609 [15484:14412:0105/144636.608:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 14:46:53.244 [15484:14412:0105/144653.243:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 15:03:47.329 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 15:04:02.947 [19676:12124:0105/150402.946:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 15:04:03.229 [19676:12124:0105/150403.229:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 15:04:32.436 [19676:12124:0105/150432.436:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 15:04:52.298 [19676:12124:0105/150452.298:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 15:05:36.418 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 15:08:57.451 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 15:09:19.25 [7580:17364:0105/150919.023:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 15:09:24.605 [7580:17364:0105/150924.604:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 05, 2026 15:09:43.193 [7580:17364:0105/150943.192:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 15:10:37.435 [7580:17364:0105/151037.434:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 15:10:46.635 [7580:17364:0105/151046.633:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 15:11:12.815 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 15:11:19.129 [12072:17772:0105/151119.128:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 15:11:19.336 [12072:17772:0105/151119.336:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 15:11:46.943 [12072:17772:0105/151146.941:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 15:12:49.199 [12072:17772:0105/151249.198:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 15:42:13.898 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 15:42:21.905 [8840:11384:0105/154221.903:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 15:42:21.911 [8840:11384:0105/154221.910:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 15:42:46.692 [8840:11384:0105/154246.692:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 15:43:46.533 [8840:11384:0105/154346.532:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 05, 2026 15:43:51.960 [8840:11384:0105/154351.959:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 15:45:34.638 [8840:11384:0105/154534.637:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 16:58:25.443 [8840:11384:0105/165825.433:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 17:47:22.995 [8840:11384:0105/174722.991:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 17:47:34.818 [8840:11384:0105/174734.816:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 18:50:28.297 [8840:11384:0105/185028.297:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 18:50:28.757 [8840:11384:0105/185028.757:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 05, 2026 20:50:09.565 [8840:11384:0105/205009.565:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 05, 2026 20:54:01.441 [8840:11272:0105/205401.437:ERROR:components\device_event_log\device_event_log_impl.cc:198] [20:54:01.438] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 05, 2026 23:48:44.87 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 23:48:55.335 [2244:12504:0105/234855.334:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 23:48:55.408 [2244:12504:0105/234855.408:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 23:49:20.916 [2244:12504:0105/234920.914:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 23:49:23.166 [2244:12504:0105/234923.164:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 23:50:18.522 [2244:12504:0105/235018.521:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 23:51:46.419 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 05, 2026 23:52:06.751 [21392:2408:0105/235206.750:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 23:52:06.828 [21392:2408:0105/235206.826:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 23:52:29.666 [21392:2408:0105/235229.666:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 05, 2026 23:52:32.350 [21392:2408:0105/235232.349:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 05, 2026 23:53:32.488 [21392:2408:0105/235332.487:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 05, 2026 23:59:39.675 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:00:20.433 [21024:19356:0106/000020.432:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 06, 2026 24:05:07.434 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:05:20.334 [19492:14548:0106/000520.333:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:05:20.361 [19492:14548:0106/000520.361:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:05:40.661 [19492:14548:0106/000540.660:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:05:42.188 [19492:14548:0106/000542.187:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:06:04.886 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:07:52.56 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:08:11.936 [19508:6928:0106/000811.936:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:08:12.38 [19508:6928:0106/000812.038:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:09:40.532 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:10:03.219 [21888:17728:0106/001003.219:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 06, 2026 24:10:26.171 [21888:17728:0106/001026.170:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 06, 2026 24:12:13.642 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:13:06.653 [17200:19296:0106/001306.649:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:13:06.669 [17200:19296:0106/001306.667:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:13:29.409 [17200:19296:0106/001329.408:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:13:33.425 [17200:19296:0106/001333.423:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:14:21.940 [17200:19296:0106/001421.939:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 06, 2026 24:15:43.192 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:15:51.90 [19472:21136:0106/001551.088:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:15:51.124 [19472:21136:0106/001551.124:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:16:52.959 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:16:59.241 [17992:15212:0106/001659.239:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:16:59.257 [17992:15212:0106/001659.256:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:17:25.380 [17992:15212:0106/001725.377:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:17:27.429 [17992:15212:0106/001727.429:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:18:59.613 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:19:07.492 [8036:15508:0106/001907.491:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:19:07.495 [8036:15508:0106/001907.494:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:19:29.27 [8036:15508:0106/001929.026:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:19:36.134 [8036:15508:0106/001936.134:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:20:27.448 [8036:15508:0106/002027.448:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 06, 2026 24:21:04.538 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 24:21:19.982 [15548:17372:0106/002119.981:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:21:19.984 [15548:17372:0106/002119.984:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:21:41.504 [15548:17372:0106/002141.504:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:21:46.08 [15548:17372:0106/002146.007:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:22:29.870 [15548:17372:0106/002229.869:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:22:30.735 [15548:17372:0106/002230.734:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 24:23:56.257 [15548:17372:0106/002356.257:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 24:24:00.449 [15548:17372:0106/002400.448:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 12:56:05.447 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 12:56:13.55 [14968:18016:0106/125613.054:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 12:56:13.67 [14968:18016:0106/125613.067:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 12:56:41.281 [14968:18016:0106/125641.280:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 06, 2026 12:57:35.830 [14968:18016:0106/125735.829:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 06, 2026 13:07:48.157 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 13:08:53.818 [4392:23384:0106/130853.817:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 06, 2026 13:09:20.710 [4392:23384:0106/130920.708:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 06, 2026 13:17:17.95 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 06, 2026 13:17:34.689 [6120:13200:0106/131734.689:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 06, 2026 13:17:34.819 [6120:13200:0106/131734.818:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 06, 2026 13:18:02.999 [6120:13200:0106/131802.998:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+1월 07, 2026 09:38:41.608 NEW SESSION
+1월 07, 2026 09:38:41.608 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 09:38:47.818 [10024:15444:0107/093847.817:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 07, 2026 09:39:14.169 [10024:15444:0107/093914.168:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 07, 2026 11:18:12.265 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 12:08:52.159 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 12:08:58.862 [4324:17436:0107/120858.861:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 07, 2026 13:00:28.799 [4324:17436:0107/130028.795:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 07, 2026 13:49:37.601 [4324:17436:0107/134937.599:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 07, 2026 13:49:38.07 [4324:17436:0107/134938.007:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 07, 2026 13:51:19.593 [4324:17436:0107/135119.593:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 07, 2026 14:35:21.325 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 14:35:25.789 [15504:14712:0107/143525.787:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 07, 2026 14:35:53.941 [15504:14712:0107/143553.940:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 07, 2026 14:41:15.853 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 14:41:30.882 [1804:14624:0107/144130.882:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 14:41:58.953 [1804:14624:0107/144158.952:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 07, 2026 14:42:00.994 [1804:14624:0107/144200.993:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 14:42:33.984 [1804:14624:0107/144233.983:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 07, 2026 14:42:47.253 [1804:14624:0107/144247.253:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 14:43:24.464 [1804:14624:0107/144324.464:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 07, 2026 14:44:26.855 [1804:14624:0107/144426.854:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 14:45:36.650 [1804:14624:0107/144536.649:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 07, 2026 14:47:30.173 [1804:14624:0107/144730.173:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 21:49:04.881 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 21:49:24.442 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 21:49:28.970 [3772:16936:0107/214928.969:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 21:49:29.71 [3772:16936:0107/214929.070:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 07, 2026 21:49:51.622 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 21:52:59.424 [8444:7976:0107/215259.424:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 07, 2026 21:53:26.610 [8444:7976:0107/215326.599:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 07, 2026 21:59:21.72 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 22:02:18.270 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 22:12:16.41 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 07, 2026 22:12:20.807 [10032:7996:0107/221220.807:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 07, 2026 22:12:20.891 [10032:7996:0107/221220.889:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 07, 2026 22:12:51.93 [10032:7996:0107/221251.092:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 07, 2026 22:13:50.151 [10032:7996:0107/221350.149:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 09:13:56.518 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 09:14:45.757 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 09:14:50.60 [3992:13640:0108/091450.060:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 09:14:50.72 [3992:13640:0108/091450.071:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 10:04:31.999 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 10:04:43.613 [21388:22068:0108/100443.613:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 10:04:59.127 [21388:22068:0108/100459.126:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 10:05:12.774 [21388:22068:0108/100512.774:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 10:05:25.582 [21388:22068:0108/100525.582:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 10:06:01.388 [21388:22068:0108/100601.388:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 10:29:33.75 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 10:29:44.80 [19612:11860:0108/102944.079:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 10:30:06.716 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 10:30:13.961 [17472:15380:0108/103013.960:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 10:30:14.188 [17472:15380:0108/103014.187:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 10:30:39.320 [17472:15380:0108/103039.320:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 10:31:39.466 [17472:15380:0108/103139.464:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 10:49:55.319 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 10:50:08.104 [18064:15160:0108/105008.104:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 10:50:08.848 [18064:15160:0108/105008.848:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 10:50:37.607 [18064:15160:0108/105037.606:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 10:51:24.568 [18064:15160:0108/105124.567:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 10:51:41.990 [18064:15160:0108/105141.989:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 10:52:29.799 [18064:15160:0108/105229.799:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 08, 2026 10:53:18.285 [18064:15160:0108/105318.284:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 10:54:15.33 [18064:15160:0108/105415.032:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 11:13:14.587 [18064:15160:0108/111314.582:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 11:13:14.609 [18064:15160:0108/111314.601:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 08, 2026 11:13:17.212 [18064:15160:0108/111317.212:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 08, 2026 11:15:17.24 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 11:17:37.288 [3116:10112:0108/111737.287:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 11:36:11.550 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 11:36:16.938 [2844:9572:0108/113616.937:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 11:36:17.21 [2844:9572:0108/113617.019:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 11:36:46.707 [2844:9572:0108/113646.707:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 11:37:32.994 [2844:9572:0108/113732.994:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 11:37:43.658 [2844:9572:0108/113743.658:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 11:39:04.442 [2844:9572:0108/113904.423:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 11:42:43.73 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 11:42:47.649 [20596:22144:0108/114247.648:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 11:42:47.866 [20596:22144:0108/114247.866:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 11:43:18.696 [20596:22144:0108/114318.695:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 11:44:18.468 [20596:22144:0108/114418.467:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 12:13:40.297 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 12:13:48.843 [18980:9568:0108/121348.842:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 12:47:38.575 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 12:47:47.219 [9120:8820:0108/124747.218:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 12:47:47.358 [9120:8820:0108/124747.358:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 12:48:08.776 [9120:8820:0108/124808.775:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 12:48:14.816 [9120:8820:0108/124814.815:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 12:48:59.668 [9120:8820:0108/124859.667:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 12:49:01.881 [9120:8820:0108/124901.880:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 12:50:36.48 [9120:8820:0108/125036.047:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 12:50:52.565 [9120:8820:0108/125052.564:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 12:53:46.734 [9120:8820:0108/125346.720:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 12:59:14.109 [9120:8820:0108/125914.107:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 13:01:50.614 [9120:8820:0108/130150.614:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 13:51:51.401 [9120:8820:0108/135151.400:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 13:52:06.229 [9120:8820:0108/135206.226:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 08, 2026 13:52:44.01 [9120:8820:0108/135244.000:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 08, 2026 14:27:29.555 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 14:27:41.597 [23740:19492:0108/142741.596:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 14:27:54.969 [23740:19492:0108/142754.963:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 14:28:03.898 [23740:19492:0108/142803.898:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 14:29:19.291 [23740:19492:0108/142919.291:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 14:40:15.671 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 14:40:27.683 [23016:18392:0108/144027.683:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 14:40:36.919 [23016:18392:0108/144036.919:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 14:40:51.201 [23016:18392:0108/144051.200:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 14:41:00.15 [23016:18392:0108/144100.015:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 14:41:45.252 [23016:18392:0108/144145.251:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 14:42:02.708 [23016:18392:0108/144202.706:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 14:42:56.949 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 14:43:10.765 [24240:23052:0108/144310.765:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 14:43:10.836 [24240:23052:0108/144310.835:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 14:43:37.524 [24240:23052:0108/144337.522:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 14:44:41.206 [24240:23052:0108/144441.205:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 15:18:28.881 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 15:19:01.989 [4424:19324:0108/151901.988:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 15:19:06.465 [4424:19324:0108/151906.464:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 15:19:41.780 [4424:19324:0108/151941.779:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 15:20:27.432 [4424:19324:0108/152027.418:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 15:20:28.914 [4424:19324:0108/152028.914:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 15:22:09.87 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 15:22:25.852 [23940:19228:0108/152225.851:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 15:22:25.886 [23940:19228:0108/152225.886:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 15:22:55.83 [23940:19228:0108/152255.083:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 15:23:53.519 [23940:19228:0108/152353.519:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 15:35:10.880 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 15:35:19.207 [21096:8008:0108/153519.205:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 16:06:41.851 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 16:06:53.87 [4796:18748:0108/160653.087:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:06:53.681 [4796:18748:0108/160653.681:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 16:07:50.294 [4796:18748:0108/160750.292:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:08:06.844 [4796:18748:0108/160806.843:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 16:08:56.891 [4796:18748:0108/160856.891:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:10:32.316 [4796:18748:0108/161032.301:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:14:26.595 [4796:18748:0108/161426.584:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 16:30:22.341 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 16:30:35.401 [12820:23696:0108/163035.400:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:30:35.503 [12820:23696:0108/163035.502:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 16:31:01.587 [12820:23696:0108/163101.586:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 16:31:59.284 [12820:23696:0108/163159.284:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 16:32:00.417 [12820:23696:0108/163200.413:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 16:33:36.969 [12820:23696:0108/163336.969:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 16:38:14.411 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 16:38:19.72 [15812:17972:0108/163819.072:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 08, 2026 16:38:19.173 [15812:17972:0108/163819.173:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 08, 2026 16:38:46.20 [15812:17972:0108/163846.020:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 16:39:27.674 [15812:17972:0108/163927.673:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 08, 2026 16:39:43.189 [15812:17972:0108/163943.188:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 08, 2026 17:11:39.962 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 17:13:15.712 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 08, 2026 17:13:42.882 [20048:20864:0108/171342.881:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 08, 2026 17:14:10.764 [20048:20864:0108/171410.756:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 09, 2026 10:39:50.210 NEW SESSION
+1월 09, 2026 10:39:50.210 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 09, 2026 10:45:43.103 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 09, 2026 10:45:55.855 [13144:5804:0109/104555.855:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 09, 2026 10:46:18.263 [13144:5804:0109/104618.262:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 09, 2026 10:46:59.884 [13144:5804:0109/104659.884:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 09, 2026 11:01:36.447 [13144:5804:0109/110136.446:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 11:03:22.194 [13144:5804:0109/110322.192:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 11:03:57.02 [13144:5804:0109/110357.002:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 11:05:03.121 [13144:5804:0109/110503.121:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 12:19:48.484 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 09, 2026 12:19:54.793 [14228:14280:0109/121954.792:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 09, 2026 12:20:05.384 [14228:14280:0109/122005.383:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 09, 2026 12:20:22.815 [14228:14280:0109/122022.814:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 09, 2026 12:21:25.995 [14228:14280:0109/122125.994:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 09, 2026 12:21:32.655 [14228:14280:0109/122132.654:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 12:37:14.831 [14228:14280:0109/123714.821:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 12:37:14.849 [14228:14280:0109/123714.823:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 12:37:20.00 [14228:14280:0109/123719.999:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 12:37:23.571 [14228:14280:0109/123723.559:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 13:01:19.94 [14228:14280:0109/130119.091:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 13:40:51.228 [14228:14280:0109/134051.228:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 14:37:26.464 [14228:14280:0109/143726.463:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 14:37:26.543 [14228:14280:0109/143726.542:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 09, 2026 14:42:33.884 [14228:13820:0109/144233.883:ERROR:CONSOLE:1] "Request Page.reload failed. {"code":-32602,"message":"Reload was discarded because the page already navigated"}", source: devtools://devtools/bundled/core/protocol_client/protocol_client.js (1)
+1월 09, 2026 15:05:28.325 [14228:14280:0109/150528.322:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 15:06:46.484 [14228:14280:0109/150646.484:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 15:52:44.557 [14228:14280:0109/155244.555:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 16:04:33.362 [14228:14280:0109/160433.361:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 16:05:40.355 [14228:14280:0109/160540.353:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 09, 2026 16:39:03.750 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 09, 2026 16:39:17.653 [1644:17516:0109/163917.651:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 10, 2026 21:56:46.523 NEW SESSION
+1월 10, 2026 21:56:46.523 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+1월 12, 2026 09:49:45.228 NEW SESSION
+1월 12, 2026 09:49:45.229 [24652:26536:0112/094945.225:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 09:49:45.582 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 09:50:41.408 [16896:18088:0112/095041.408:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 09:50:41.680 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 09:50:49.133 [16896:13388:0112/095049.133:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 09:51:10.826 [16896:13388:0112/095110.825:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 09:52:00.458 [16896:13388:0112/095200.457:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 10:38:38.158 [16896:18088:0112/103838.154:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:38:38.156] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 12, 2026 10:38:38.204 [16896:18088:0112/103838.202:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:38:38.206] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 12, 2026 10:38:40.957 [16896:18088:0112/103840.956:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:38:40.959] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 12, 2026 10:38:54.931 [16896:13388:0112/103854.927:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 10:38:58.102 [16896:13388:0112/103858.101:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 10:51:14.05 [16896:13388:0112/105114.005:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 11:15:17.509 [16896:18088:0112/111517.507:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:15:17.507] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 12, 2026 11:15:17.511 [16896:18088:0112/111517.507:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:15:17.508] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 12, 2026 11:15:35.121 [16896:13388:0112/111535.120:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 11:15:56.162 [16896:13388:0112/111556.159:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 12, 2026 11:26:53.762 [16896:18088:0112/112653.762:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:26:53.762] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 12, 2026 11:26:53.811 [16896:18088:0112/112653.810:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:26:53.811] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 12, 2026 11:27:31.532 [16896:13388:0112/112731.531:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 12:50:05.797 [14764:24608:0112/125005.794:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 12:50:06.176 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 12:50:11.251 [14764:8884:0112/125011.250:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 13:01:18.988 [14764:8884:0112/130118.986:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 13:51:41.311 [14764:8884:0112/135141.311:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 13:51:41.717 [14764:8884:0112/135141.716:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 14:05:58.211 [20256:27376:0112/140558.210:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 14:05:58.626 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 14:06:06.474 [20256:18340:0112/140606.473:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 14:51:52.989 [11856:27464:0112/145152.988:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 14:51:53.328 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 14:52:02.147 [11856:7992:0112/145202.146:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 15:02:56.759 [11856:7992:0112/150256.756:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 15:04:04.580 [11856:7992:0112/150404.580:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 15:30:24.461 [8964:13696:0112/153024.460:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 15:30:25.74 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 15:30:41.311 [8964:24356:0112/153041.309:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 15:31:07.716 [8964:24356:0112/153107.716:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 15:31:53.57 [8964:24356:0112/153153.056:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 15:51:16.152 [7228:26620:0112/155116.145:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 15:51:17.35 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 15:51:37.519 [7228:1292:0112/155137.518:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 15:52:40.836 [26604:21176:0112/155240.835:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 15:52:41.858 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 15:53:02.848 [26604:28232:0112/155302.846:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 15:53:26.254 [26604:28232:0112/155326.251:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 15:55:14.342 [18708:23428:0112/155514.341:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 15:55:15.18 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 15:55:36.279 [18708:16012:0112/155536.277:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:14:22.865 [29684:26176:0112/161422.865:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:14:23.151 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:14:33.648 [29684:24832:0112/161433.646:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:15:00.592 [29684:24832:0112/161500.591:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:15:45.484 [29684:24832:0112/161545.482:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:17:13.78 [29684:24832:0112/161713.065:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:29:43.348 [24076:12348:0112/162943.347:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:29:43.622 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:29:49.595 [24076:26692:0112/162949.593:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:30:10.485 [24076:26692:0112/163010.483:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 12, 2026 16:30:12.510 [24076:26692:0112/163012.509:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:30:59.539 [24076:26692:0112/163059.538:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:31:01.302 [24076:26692:0112/163101.301:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 12, 2026 16:34:27.877 [19232:27368:0112/163427.876:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:34:28.948 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:35:01.637 [19232:20792:0112/163501.637:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:40:21.398 [28692:17104:0112/164021.397:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:40:21.686 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:40:30.546 [28692:24644:0112/164030.546:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:40:57.635 [28692:24644:0112/164057.633:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:41:40.169 [28692:24644:0112/164140.168:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:43:59.457 [25068:16756:0112/164359.456:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:44:00.193 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:44:16.779 [25068:26936:0112/164416.777:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:44:39.913 [25068:26936:0112/164439.911:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 16:52:16.836 [19400:21912:0112/165216.835:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 16:52:17.570 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 16:52:22.861 [19400:22860:0112/165222.859:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 16:52:45.209 [19400:22860:0112/165245.207:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 17:02:18.80 [19400:22860:0112/170218.079:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 17:02:59.224 [19400:22860:0112/170259.223:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 17:17:58.175 [26904:20036:0112/171758.173:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 17:17:58.546 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 17:18:10.966 [26904:24328:0112/171810.966:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 17:23:15.309 [2996:8388:0112/172315.308:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 17:23:15.745 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 17:23:35.927 [2996:21988:0112/172335.926:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 17:23:58.570 [2996:21988:0112/172358.570:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 12, 2026 17:48:02.313 [2996:21988:0112/174802.311:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 19:23:20.925 [2996:21988:0112/192319.193:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 12, 2026 19:23:22.731 [2996:29452:0112/192321.314:ERROR:components\system_cpu\cpu_probe_win.cc:120] PdhCollectQueryData failed: Error (0x13D) while retrieving error. (0x800007D5)
+1월 12, 2026 19:54:18.401 [2996:24956:0112/195418.400:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_TIMED_OUT)
+1월 12, 2026 19:54:19.47 [2996:28144:0112/195418.957:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0xC0000BC6)
+1월 12, 2026 19:54:19.632 [2996:21988:0112/195419.632:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 19:54:23.479 [2996:21988:0112/195423.479:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 12, 2026 19:54:23.481 [2996:23952:0112/195423.480:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NETWORK_CHANGED)
+1월 12, 2026 19:55:49.729 [2996:8388:0112/195549.723:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:55:49.712] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 12, 2026 21:18:50.699 [30044:30600:0112/211850.698:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 12, 2026 21:18:51.259 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 12, 2026 21:19:06.99 [30044:29136:0112/211906.098:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 21:19:35.211 [30044:29136:0112/211935.211:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 21:20:34.674 [30044:29136:0112/212034.672:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 12, 2026 21:22:10.281 [30044:29136:0112/212210.279:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 13, 2026 10:21:43.930 NEW SESSION
+1월 13, 2026 10:21:43.931 [16464:19680:0113/102143.924:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 10:21:44.525 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 10:21:50.895 [16464:2112:0113/102150.893:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 10:22:11.773 [16464:2112:0113/102211.772:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 13, 2026 10:22:12.381 [16464:2112:0113/102212.379:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 10:22:54.225 [16464:2112:0113/102254.224:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 13, 2026 11:15:25.455 [22284:21840:0113/111525.435:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 11:15:26.110 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 11:15:31.521 [22284:22180:0113/111531.520:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 11:16:21.813 [13184:9436:0113/111621.812:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 11:16:22.108 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 11:16:25.598 [13184:6972:0113/111625.598:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 11:35:04.790 [10644:12364:0113/113504.790:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 11:35:05.134 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 11:35:09.96 [10644:16700:0113/113509.095:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 12:00:18.45 [10644:16700:0113/120018.031:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 12:02:07.779 [10644:16700:0113/120207.779:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 12:07:18.462 [20640:20792:0113/120718.462:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:07:18.777 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:07:22.629 [20640:12388:0113/120722.627:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 12:07:54.150 [20640:12388:0113/120754.149:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 12:08:52.203 [20640:12388:0113/120852.202:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 12:09:20.917 [19340:19120:0113/120920.916:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:09:21.234 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:09:24.975 [19340:12536:0113/120924.974:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 12:28:14.185 [580:296:0113/122814.184:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:28:14.487 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:28:18.741 [580:20004:0113/122818.741:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 12:47:21.275 [10512:17128:0113/124721.274:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:47:21.568 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:47:40.331 [22320:18868:0113/124740.330:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:47:40.588 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:48:04.209 [16476:1176:0113/124804.209:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:48:04.435 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:49:24.955 [14712:13712:0113/124924.955:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:49:25.214 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:49:44.190 [14712:22516:0113/124944.190:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 12:50:03.889 [22176:18700:0113/125003.889:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 13, 2026 12:50:04.288 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 13, 2026 12:50:09.417 [22176:2096:0113/125009.416:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 13, 2026 12:50:37.819 [22176:2096:0113/125037.819:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 13, 2026 13:05:29.249 [22176:2096:0113/130529.248:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 13:21:07.170 [22176:2096:0113/132107.167:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 14:13:05.874 [22176:2096:0113/141305.873:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+1월 13, 2026 14:17:54.861 [22176:18700:0113/141754.847:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:17:54.848] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 13, 2026 14:17:54.902 [22176:18700:0113/141754.900:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:17:54.901] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 13, 2026 14:19:16.62 [22176:2096:0113/141916.061:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 14:35:23.362 [22176:2096:0113/143523.359:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 14:36:00.502 [22176:2096:0113/143600.501:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 14:36:09.629 [22176:2096:0113/143609.627:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 14:40:54.296 [22176:18700:0113/144054.295:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:40:54.295] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 13, 2026 14:40:54.308 [22176:18700:0113/144054.308:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:40:54.308] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 13, 2026 14:42:40.426 [22176:2096:0113/144240.426:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 14:42:40.485 [22176:2096:0113/144240.484:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 14:50:30.121 [22176:18700:0113/145030.120:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:50:30.120] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 13, 2026 14:50:30.192 [22176:18700:0113/145030.185:ERROR:components\device_event_log\device_event_log_impl.cc:198] [14:50:30.185] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 13, 2026 14:50:58.671 [22176:2096:0113/145058.669:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 14:51:19.767 [22176:2096:0113/145119.752:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 13, 2026 17:03:11.342 [22176:2096:0113/170311.332:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 17:03:11.356 [22176:2096:0113/170311.348:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 17:03:16.581 [22176:2096:0113/170316.579:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 17:03:20.175 [22176:2096:0113/170320.174:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 17:03:36.282 [22176:2096:0113/170336.282:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 17:04:17.233 [22176:2096:0113/170417.232:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 19:51:24.929 [22176:18700:0113/195124.925:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:51:24.903] USB: usb_service_win.cc:73 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 23}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 13, 2026 19:51:25.256 [22176:2096:0113/195125.256:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 13, 2026 19:51:25.486 [22176:19220:0113/195125.485:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 13, 2026 19:51:28.563 [22176:14756:0113/195128.560:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 13, 2026 20:00:15.464 [22176:18700:0113/200015.462:ERROR:components\device_event_log\device_event_log_impl.cc:198] [20:00:15.462] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 13, 2026 21:09:49.285 [22176:2096:0113/210949.277:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 13, 2026 21:36:22.292 [22176:2096:0113/213622.288:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+
+1월 14, 2026 09:12:07.594 NEW SESSION
+1월 14, 2026 09:12:07.594 [7768:11936:0114/091207.591:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 09:12:07.866 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 09:15:10.355 [7768:18196:0114/091510.354:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 09:15:31.191 [7768:18196:0114/091531.190:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 09:15:37.710 [7768:18196:0114/091537.709:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 09:16:16.508 [7768:18196:0114/091616.508:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 09:17:24.173 [7768:18196:0114/091724.171:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 09:19:13.993 [9504:20988:0114/091913.992:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 09:19:14.351 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 09:19:18.755 [9504:8884:0114/091918.754:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 09:19:46.864 [9504:8884:0114/091946.864:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 09:30:27.592 [19764:8824:0114/093027.592:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 09:30:27.927 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 09:30:38.391 [19764:2208:0114/093038.389:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 09:31:02.31 [19764:2208:0114/093102.030:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 09:31:41.281 [17264:13032:0114/093141.281:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 09:31:41.557 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 09:31:44.702 [17264:18988:0114/093144.701:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 09:59:31.522 [17264:18988:0114/095931.517:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 10:02:24.854 [17264:18988:0114/100224.854:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 10:03:33.233 [17264:18988:0114/100333.232:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 10:19:39.37 [7272:16176:0114/101939.037:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 10:19:39.322 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 10:19:43.750 [7272:13236:0114/101943.749:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 10:20:07.201 [7272:13236:0114/102007.200:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 10:20:55.679 [10908:21664:0114/102055.678:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 10:20:55.936 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 10:21:02.60 [10908:20256:0114/102102.060:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 10:29:54.866 [18268:10120:0114/102954.865:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 10:29:55.222 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 10:30:05.730 [19408:17908:0114/103005.729:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 10:30:06.67 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 10:31:52.882 [18188:13160:0114/103152.882:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 10:31:53.221 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 10:31:59.387 [18188:16620:0114/103159.385:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 10:32:27.65 [18188:16620:0114/103227.064:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 10:33:14.738 [18188:16620:0114/103314.737:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:19:12.558 [21308:14920:0114/111912.556:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 11:19:12.977 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 11:22:14.758 [21308:12600:0114/112214.757:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:22:35.557 [21308:12600:0114/112235.557:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 11:22:43.238 [21308:12600:0114/112243.223:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:23:23.390 [21308:12600:0114/112323.390:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 11:23:37.177 [21308:12600:0114/112337.166:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 11:24:36.127 [21308:12600:0114/112436.127:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 11:26:26.366 [21308:12600:0114/112626.365:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 11:26:33.578 [21308:14920:0114/112633.577:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:26:33.565] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 14, 2026 11:26:33.599 [21308:14920:0114/112633.598:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:26:33.598] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 14, 2026 11:27:43.287 [21308:12600:0114/112743.286:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 11:28:00.669 [21308:12600:0114/112800.668:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 11:29:03.540 [21308:12600:0114/112903.539:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 11:48:34.57 [8296:20564:0114/114834.052:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 11:48:34.808 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 11:48:46.93 [8296:16588:0114/114846.093:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:49:10.636 [8296:16588:0114/114910.636:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:50:10.426 [8296:16588:0114/115010.425:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:51:49.577 [8296:16588:0114/115149.576:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 11:55:32.942 [8296:16588:0114/115532.942:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 12:01:23.975 [8296:16588:0114/120123.975:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 13:02:49.897 [8296:16588:0114/130249.889:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 14:08:41.867 [8296:16588:0114/140841.865:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 15:08:41.730 [8296:16588:0114/150841.683:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 15:09:02.776 [8296:16588:0114/150902.775:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 15:09:52.418 [8296:16588:0114/150952.417:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 15:11:14.20 [8296:16588:0114/151114.019:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 14, 2026 15:12:43.926 [8296:16588:0114/151243.924:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:16:26.688 [8296:16588:0114/151626.687:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:21:48.300 [8296:16588:0114/152148.299:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:21:53.715 [8296:16588:0114/152153.714:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:21:57.266 [8296:16588:0114/152157.265:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:24:38.710 [8296:16588:0114/152438.708:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:24:38.712 [8296:16588:0114/152438.710:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 14, 2026 15:37:31.910 [8296:16588:0114/153731.909:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 14, 2026 15:42:03.161 [8296:16588:0114/154203.160:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+
+1월 14, 2026 21:51:21.289 NEW SESSION
+1월 14, 2026 21:51:21.289 [1608:18776:0114/215121.286:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 21:51:21.952 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 21:52:23.543 [24920:9944:0114/215223.542:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 21:52:23.881 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 21:52:27.343 [24920:16212:0114/215227.342:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 14, 2026 21:52:34.686 [17432:13552:0114/215234.686:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 21:52:35.64 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 21:53:39.734 [15956:19200:0114/215339.734:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 14, 2026 21:53:40.31 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 14, 2026 21:53:43.365 [15956:16340:0114/215343.364:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 14, 2026 21:57:46.957 [15956:19200:0114/215746.956:ERROR:components\device_event_log\device_event_log_impl.cc:198] [21:57:46.956] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 15, 2026 09:48:34.636 [21384:308:0115/094834.632:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 09:48:35.354 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 09:49:12.830 [24012:16916:0115/094912.830:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 09:49:13.130 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 09:49:16.967 [24012:24040:0115/094916.967:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 10:24:30.93 [16400:15204:0115/102430.092:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 10:24:30.474 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 10:24:34.682 [16400:17448:0115/102434.681:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 10:37:04.05 [6184:21016:0115/103703.994:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 10:37:04.347 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 10:37:08.648 [6184:9552:0115/103708.647:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 10:37:29.877 [6184:9552:0115/103729.877:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 10:38:12.547 [6184:9552:0115/103812.545:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 10:41:13.967 [2200:20280:0115/104113.966:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 10:41:14.326 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 10:41:27.828 [2200:19932:0115/104127.827:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 11:09:18.592 [4428:21792:0115/110918.590:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 11:09:18.944 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 11:09:39.845 [4428:12016:0115/110939.845:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 15, 2026 11:10:02.684 [4428:12016:0115/111002.684:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 11:10:45.388 [4428:12016:0115/111045.387:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 11:21:08.48 [22532:6820:0115/112108.048:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 11:21:08.362 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 11:21:12.127 [22532:13732:0115/112112.126:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 11:21:36.359 [22532:13732:0115/112136.358:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 11:31:31.101 [15500:8332:0115/113131.100:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 11:31:31.576 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 11:31:39.877 [15500:16620:0115/113139.876:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 11:32:09.787 [15500:16620:0115/113209.787:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 11:33:03.274 [15500:16620:0115/113303.274:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 11:34:34.284 [15500:16620:0115/113434.284:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 12:31:09.542 [26560:15616:0115/123109.541:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 12:31:10.33 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 12:31:25.956 [26560:8112:0115/123125.956:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 12:31:52.792 [26560:8112:0115/123152.790:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 12:32:40.581 [26560:8112:0115/123240.579:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 12:34:33.548 [26560:8112:0115/123433.544:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 13:01:01.732 [26560:8112:0115/130101.725:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 15, 2026 13:46:41.182 [26560:8112:0115/134641.178:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 15, 2026 13:46:41.752 [26560:8112:0115/134641.751:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:46:44.308 [26560:8112:0115/134644.306:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:46:44.603 [26560:8112:0115/134644.602:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:57:18.103 [26560:8112:0115/135718.102:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:57:18.105 [26560:26440:0115/135718.105:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 13:57:19.620 [26560:4428:0115/135719.619:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 13:57:23.374 [26560:21304:0115/135723.373:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 13:57:32.755 [26560:21304:0115/135732.755:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 13:57:52.691 [26560:8112:0115/135752.690:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:57:52.702 [26560:21148:0115/135752.701:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 13:57:56.303 [26560:4428:0115/135756.302:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+1월 15, 2026 13:58:02.141 [26560:8112:0115/135802.138:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 15, 2026 13:58:02.148 [26560:4428:0115/135802.147:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 15, 2026 22:31:48.193 [23024:24636:0115/223148.188:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 22:31:48.717 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 22:34:50.282 [23024:26236:0115/223450.282:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 22:35:15.672 [23024:26236:0115/223515.671:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 22:45:01.454 [23024:26236:0115/224501.452:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 15, 2026 22:49:29.548 [23024:26236:0115/224929.546:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 15, 2026 22:49:32.701 [23024:24636:0115/224932.701:ERROR:components\device_event_log\device_event_log_impl.cc:198] [22:49:32.702] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 15, 2026 22:50:15.209 [20404:6388:0115/225015.209:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 22:50:15.498 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 22:50:22.650 [20404:26568:0115/225022.649:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 23:30:41.542 [16360:18352:0115/233041.540:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 23:30:42.09 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 23:31:14.238 [4092:20816:0115/233114.238:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 23:31:14.583 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 23:32:36.269 [10112:15552:0115/233236.269:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 15, 2026 23:32:36.568 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 15, 2026 23:32:40.372 [10112:16880:0115/233240.372:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 15, 2026 23:33:05.726 [10112:16880:0115/233305.725:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 15, 2026 23:44:41.500 [10112:16880:0115/234441.494:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 05:30:20.922 [10112:16880:0116/053020.920:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 05:30:22.304 [10112:16880:0116/053022.303:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 05:30:22.410 [10112:6228:0116/053022.408:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 16, 2026 05:30:23.544 [10112:16880:0116/053023.543:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 05:30:23.559 [10112:5416:0116/053023.558:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 16, 2026 05:30:23.934 [10112:5416:0116/053023.933:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 16, 2026 05:30:24.851 [10112:16880:0116/053024.849:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 05:30:24.869 [10112:6228:0116/053024.869:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+1월 16, 2026 08:59:55.417 [10112:16880:0116/085955.417:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -106
+1월 16, 2026 08:59:55.497 [10112:24640:0116/085955.497:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+1월 16, 2026 09:07:06.102 [10112:15552:0116/090706.093:ERROR:components\device_event_log\device_event_log_impl.cc:198] [09:07:06.084] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 16, 2026 09:26:20.841 [26068:20976:0116/092620.832:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 16, 2026 09:26:21.137 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 16, 2026 09:26:24.929 [26068:18360:0116/092624.929:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 09:26:45.792 [26068:18360:0116/092645.790:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 09:26:48.842 [26068:18360:0116/092648.842:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 09:27:27.221 [26068:18360:0116/092727.219:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 09:27:37.23 [26068:18360:0116/092737.022:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 16, 2026 09:51:35.395 [26068:18360:0116/095135.380:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 09:51:56.391 [26068:18360:0116/095156.390:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 09:52:41.247 [26068:18360:0116/095241.244:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 09:53:57.940 [26068:18360:0116/095357.938:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -118
+1월 16, 2026 10:02:22.663 [26068:18360:0116/100222.660:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 10:07:39.164 [26068:18360:0116/100739.163:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 10:07:44.679 [26068:20976:0116/100744.678:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:07:44.662] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 16, 2026 10:53:09.603 [26068:18360:0116/105309.592:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 10:53:18.503 [26068:18360:0116/105318.502:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 10:53:56.306 [26068:18360:0116/105356.306:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 10:55:01.04 [26068:18360:0116/105501.003:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 10:57:08.373 [26068:18360:0116/105708.373:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 11:00:44.561 [26068:17232:0116/110044.555:ERROR:components\system_cpu\cpu_probe_win.cc:120] PdhCollectQueryData failed: Error (0x13D) while retrieving error. (0x800007D5)
+1월 16, 2026 11:00:56.497 [26068:17232:0116/110056.494:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0xC0000BC6)
+1월 16, 2026 11:01:53.644 [26068:20976:0116/110153.622:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:01:53.599] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 16, 2026 11:18:01.366 [26068:20976:0116/111801.327:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:18:01.326] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 16, 2026 11:18:01.411 [26068:20976:0116/111801.350:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:18:01.350] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: �궗�슜 媛��뒫�븳 �뜲�씠�꽣媛� �뾾�뒿�땲�떎. (0x103)
+1월 16, 2026 11:18:39.387 [26068:18360:0116/111839.385:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 16, 2026 11:25:45.288 [20840:16660:0116/112545.285:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 16, 2026 11:25:45.648 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 16, 2026 11:25:55.737 [20840:7048:0116/112555.736:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 11:26:26.130 [20840:7048:0116/112626.130:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 11:27:11.820 [20840:7048:0116/112711.819:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 11:29:08.421 [20840:7048:0116/112908.420:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 11:32:01.364 [21420:1080:0116/113201.364:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 16, 2026 11:32:01.741 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 16, 2026 11:34:49.502 [21420:19588:0116/113449.488:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 16, 2026 11:34:58.60 [21420:19588:0116/113458.058:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 16, 2026 11:35:55.363 [21420:19588:0116/113555.361:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 11:36:47.903 [21420:19588:0116/113647.901:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 16, 2026 12:30:34.960 [26576:25720:0116/123034.960:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 16, 2026 12:30:35.322 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 16, 2026 22:44:30.686 [26044:17860:0116/224430.682:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 16, 2026 22:44:31.594 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 16, 2026 22:47:33.671 [26044:27452:0116/224733.670:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 22:48:01.511 [26044:27452:0116/224801.509:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 16, 2026 22:48:52.970 [26044:27452:0116/224852.970:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 17, 2026 15:09:57.58 [24920:24580:0117/150957.044:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 17, 2026 15:09:57.696 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 17, 2026 15:12:10.583 [24920:30508:0117/151210.554:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 15:12:33.992 [24920:30508:0117/151233.988:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 15:13:27.743 [24920:30508:0117/151327.637:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 15:14:52.349 [24920:30508:0117/151452.347:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 15:18:26.771 [24920:30508:0117/151826.765:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 15:25:58.847 [24920:30508:0117/152558.833:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 17, 2026 15:42:39.589 [24920:18452:0117/154234.707:ERROR:components\system_cpu\cpu_probe_win.cc:120] PdhCollectQueryData failed: Error (0x13D) while retrieving error. (0x800007D5)
+1월 17, 2026 15:42:47.531 [24920:18452:0117/154247.527:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0xC0000BC6)
+1월 17, 2026 16:04:47.909 [24920:30508:0117/160447.878:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 17, 2026 18:52:55.587 [24920:30508:0117/185255.585:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 17, 2026 18:52:56.679 [24920:30508:0117/185256.679:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 17, 2026 19:52:06.940 [24920:30508:0117/195206.939:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+1월 17, 2026 19:52:07.561 [24920:18452:0117/195207.560:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NETWORK_CHANGED)
+1월 17, 2026 19:53:33.306 [24920:24580:0117/195333.271:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:53:33.251] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 17, 2026 20:45:45.214 [24920:24580:0117/204545.193:ERROR:chrome\browser\ui\views\user_education\impl\browser_user_education_interface_impl.cc:154] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+1월 17, 2026 21:01:41.922 [23684:28368:0117/210141.921:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 17, 2026 21:01:43.108 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 17, 2026 21:01:49.419 [23684:25544:0117/210149.419:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 21:02:16.921 [23684:25544:0117/210216.921:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 21:03:09.845 [23684:25544:0117/210309.844:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 21:04:44.645 [23684:25544:0117/210444.643:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 17, 2026 21:08:19.40 [23684:25544:0117/210819.023:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 17, 2026 21:09:59.338 [23684:24040:0117/210959.301:ERROR:components\system_cpu\cpu_probe_win.cc:120] PdhCollectQueryData failed: Error (0x13D) while retrieving error. (0x800007D5)
+1월 17, 2026 21:10:11.911 [23684:23572:0117/211011.907:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0xC0000BC6)
+
+1월 18, 2026 24:41:30.119 NEW SESSION
+1월 18, 2026 24:41:30.119 [11300:9916:0118/004130.116:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 18, 2026 24:41:30.442 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 24:43:07.630 [15796:16788:0118/004307.629:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 18, 2026 24:43:07.880 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 24:43:11.145 [15796:7656:0118/004311.145:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+
+1월 18, 2026 14:49:33.769 NEW SESSION
+1월 18, 2026 14:49:33.770 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 14:49:40.641 [2320:11684:0118/144940.640:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 18, 2026 14:49:40.719 [2320:11684:0118/144940.719:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 18, 2026 14:50:10.821 [2320:11684:0118/145010.820:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 14:51:03.949 [2320:11684:0118/145103.948:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 15:43:49.790 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 15:44:04.26 [8584:5308:0118/154404.026:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 18, 2026 15:44:04.108 [8584:5308:0118/154404.107:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 18, 2026 15:44:32.918 [8584:5308:0118/154432.917:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 15:45:28.437 [8584:5308:0118/154528.437:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 15:49:27.643 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 15:49:31.820 [18036:7900:0118/154931.820:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 18, 2026 15:49:31.914 [18036:7900:0118/154931.913:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 18, 2026 15:49:54.377 [18036:7900:0118/154954.376:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 18, 2026 15:50:38.476 [18036:7900:0118/155038.475:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 18, 2026 15:51:01.597 [18036:7900:0118/155101.596:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 15:51:56.963 [18036:18348:0118/155156.962:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 5 rejected by interface blink.mojom.WidgetHost
+1월 18, 2026 15:52:26.738 [18036:7900:0118/155226.737:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 18, 2026 15:55:46.73 [18036:7900:0118/155546.071:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 16:12:46.930 [18036:7900:0118/161246.926:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 16:27:47.410 [18036:7900:0118/162747.410:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 16:27:47.819 [18036:18348:0118/162747.819:ERROR:components\device_event_log\device_event_log_impl.cc:198] [16:27:47.817] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 18, 2026 16:27:47.930 [18036:7900:0118/162747.929:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 18, 2026 16:29:16.83 [18036:7900:0118/162916.082:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 16:50:49.951 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 16:51:21.569 [20052:20540:0118/165121.569:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 17:06:23.356 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 17:06:50.361 [20580:1896:0118/170650.361:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 18, 2026 17:07:16.778 [20580:1896:0118/170716.778:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 17:27:28.629 [20580:1896:0118/172728.627:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 17:48:23.466 [20580:1896:0118/174823.465:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 17:48:24.318 [20580:1896:0118/174824.316:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 18, 2026 17:49:52.174 [20580:1896:0118/174952.172:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 17:59:50.334 [20580:1896:0118/175950.333:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 18:12:00.153 [20580:1896:0118/181200.150:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 18:12:05.580 [20580:1896:0118/181205.470:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -130
+1월 18, 2026 18:13:28.749 [20580:1896:0118/181328.503:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 19:41:46.22 [20580:1896:0118/194146.021:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 19:51:00.174 [20580:1896:0118/195100.173:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 19:51:03.998 [20580:7220:0118/195103.997:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:51:03.998] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 18, 2026 20:32:58.908 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 18, 2026 20:33:04.351 [11920:21084:0118/203304.350:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 18, 2026 20:33:04.439 [11920:21084:0118/203304.438:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 18, 2026 20:33:26.584 [11920:21084:0118/203326.584:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 18, 2026 20:34:27.483 [11920:21084:0118/203427.481:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 18, 2026 21:46:16.776 [11920:20932:0118/214616.723:ERROR:components\device_event_log\device_event_log_impl.cc:198] [21:46:16.723] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 18, 2026 21:51:45.402 [11920:20932:0118/215145.401:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 5 rejected by interface blink.mojom.WidgetHost
+
+1월 19, 2026 14:58:57.327 NEW SESSION
+1월 19, 2026 14:58:57.327 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 19, 2026 15:01:59.566 [16140:8048:0119/150159.564:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 19, 2026 15:02:23.528 [16140:8048:0119/150223.526:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 19, 2026 16:34:50.660 [16140:16860:0119/163450.657:ERROR:components\content_settings\core\browser\content_settings_pref.cc:319] Invalid pattern strings: https://[*.]naver.com,,*
+1월 19, 2026 16:34:50.848 [16140:16860:0119/163450.848:ERROR:chrome\browser\ui\views\user_education\impl\browser_user_education_interface_impl.cc:154] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+1월 19, 2026 16:34:53.01 [16140:8048:0119/163453.000:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 19, 2026 17:11:38.919 [16140:16860:0119/171138.914:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:11:38.913] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 19, 2026 17:44:55.895 [16140:8048:0119/174455.893:ERROR:google_apis\gcm\engine\mcs_client.cc:748] Received close command, resetting connection.
+1월 19, 2026 18:17:20.273 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 19, 2026 18:20:23.533 [17320:316:0119/182023.530:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+1월 19, 2026 18:20:44.140 [17320:316:0119/182044.138:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+1월 19, 2026 19:11:15.544 [17320:316:0119/191115.541:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 19, 2026 19:44:47.805 [17320:316:0119/194447.805:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+1월 19, 2026 19:46:01.805 [17320:10968:0119/194601.801:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:46:01.802] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: �슂�냼媛� �뾾�뒿�땲�떎. (0x490)
+1월 19, 2026 21:46:15.894 [17320:10968:0119/214615.888:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 5 rejected by interface blink.mojom.WidgetHost
+1월 20, 2026 21:11:27.173 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 20, 2026 21:11:34.743 [14620:14568:0120/211134.742:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 20, 2026 21:11:34.761 [14620:14568:0120/211134.761:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+1월 21, 2026 01:34:11.46 Created TensorFlow Lite XNNPACK delegate for CPU.
+1월 21, 2026 01:34:29.952 [21492:19176:0121/013429.951:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -127
+1월 21, 2026 01:34:30.161 [21492:19176:0121/013430.160:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.

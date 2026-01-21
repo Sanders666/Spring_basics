@@ -1,0 +1,5 @@
+package org.joonzis.security.domain;
+
+public class Customer {
+
+}

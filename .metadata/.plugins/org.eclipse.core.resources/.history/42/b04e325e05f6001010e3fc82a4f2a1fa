@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  security-context.xml
+  - Spring Security 전용 설정 파일
+  - 인증(Authentication), 인가(Authorization), 로그인/로그아웃, 권한 처리 담당
+-->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:security="http://www.springframework.org/schema/security"
+	xsi:schemaLocation="http://www.springframework.org/schema/security http://www.springframework.org/schema/security/spring-security.xsd
+		http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+	
+	<!-- Beans -->
+	<!-- 
+		접근 권한 부족 시 처리 Handler
+	  - 인증은 되었지만 권한이 없는 경우
+	  - /accessError 로 리다이렉트
+	-->
+	<bean id="customAccessDenied" class="org.joonzis.security.CustomAccessDeniedHandler"></bean>
+	<!--
+	  로그인 성공 시 처리 Handler
+	  - 권한(ROLE)에 따라 이동 페이지 분기
+	  - ROLE_ADMIN / ROLE_MEMBER 구분
+	-->
+	<bean id="customLoginSuccess" class="org.joonzis.security.CustomLoginSuccessHandler"></bean>
+	<!--
+	  비밀번호 암호화 Encoder
+	  - BCrypt 단방향 암호화
+	  - 회원가입 / 로그인 시 사용
+	-->
+	<bean id="bcryptPasswordEncoder" class="org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder"></bean>
+	<!--
+	  사용자 정보 로딩 서비스
+	  - UserDetailsService 구현체
+	  - DB(tbl_member, tbl_member_auth)에서 사용자 조회
+	-->
+	<bean id="customUserDetailService" class="org.joonzis.security.CustomUserDetailService"></bean>
+	<!--
+	  메서드 단위 보안 활성화
+	  - @PreAuthorize, @PostAuthorize 사용 가능
+	  - Service / Controller 레벨에서 권한 제어
+	-->
+	<security:global-method-security pre-post-annotations="enabled"/>
+	
+	
+	<!-- HTTP 통신 보안 구성 요소 -->
+	<security:http auto-config="true">
+		<!--
+		  회원 관련 URL
+		  - 회원가입, 로그인 등은 누구나 접근 가능
+		-->
+		<security:intercept-url pattern="/member/**" access="permitAll"/>
+		<!--
+		  샘플 테스트 URL (전체 공개)
+		-->
+		<security:intercept-url pattern="/sample/all" access="permitAll"/>
+		<!--
+		  일반 회원 전용 페이지
+		-->
+		<security:intercept-url pattern="/sample/member" access="hasRole('ROLE_MEMBER')"/>
+		<!--
+		  관리자 전용 페이지
+		-->
+		<security:intercept-url pattern="/sample/admin" access="hasRole('ROLE_ADMIN')"/>
+		<!--
+		  게시글 수정 / 삭제
+		  - 로그인 사용자만 접근 가능
+		-->
+		<security:intercept-url pattern="/board/modify" access="isAuthenticated()" />
+		<security:intercept-url pattern="/board/remove" access="isAuthenticated()" />
+		
+		
+		<!-- <security:form-login/>  -->
+		
+		<!--  <security:form-login 
+			login-page="/customLogin"
+			authentication-success-handler-ref="customLoginSuccess"/> -->
+			
+			
+		<!--
+		  기본 로그인 폼 사용 (Spring Security 제공)
+		  ※ 커스텀 로그인 페이지 사용
+		-->	
+		<security:form-login 
+			login-page="/customLogin"/>
+				
+		<!--
+		  로그아웃 설정
+		  - 세션 무효화
+		  - remember-me 쿠키 삭제
+		-->
+		<security:logout
+			logout-url="/customLogout"
+			invalidate-session="true"
+			delete-cookies="remember-me"/>
+		
+		<!--  <security:access-denied-handler error-page="/accessError"/>  -->
+		<!--
+		  접근 권한 오류 처리
+		  - 인증은 되었으나 권한이 없는 경우
+		-->
+		<security:access-denied-handler ref="customAccessDenied"/>
+		
+		<!--
+		  CSRF 보호 비활성화
+		  - 학습/테스트 목적
+		  - 실서비스에서는 활성화 권장
+		-->
+		<security:csrf disabled="true"/>
+		
+		<!--
+		  자동 로그인 (Remember-Me)
+		  - 쿠키 + DB 기반 토큰
+		  - 7일 유지 (604800초)
+		-->
+		<security:remember-me
+			data-source-ref="dataSource"
+			token-validity-seconds="604800"/>
+		
+		
+	</security:http>
+
+	<!-- 사용자 인증 관리 -->
+	<security:authentication-manager>
+		<!--
+		  사용자 인증 Provider
+		  - CustomUserDetailService 사용
+		-->
+		<security:authentication-provider user-service-ref="customUserDetailService">
+			<!--  <security:user-service>
+				<security:user 
+					name="member" 
+					password="{noop}member"
+					authorities="ROLE_MEMBER"/>
+				<security:user 
+					name="admin" 
+					password="{noop}admin"
+					authorities="ROLE_MEMBER, ROLE_ADMIN"/>
+			</security:user-service>  -->
+			
+			<!--  <security:jdbc-user-service 
+				data-source-ref="dataSource"
+				users-by-username-query="select userid, userpw, enabled from tbl_member where userid=?"
+				authorities-by-username-query="select userid, auth from tbl_member_auth where userid=?"/> -->
+			<!--
+			  비밀번호 암호화 방식 지정
+			  - BCryptPasswordEncoder 사용
+			-->
+			<security:password-encoder ref="bcryptPasswordEncoder"/>
+		</security:authentication-provider>
+	</security:authentication-manager>
+</beans>

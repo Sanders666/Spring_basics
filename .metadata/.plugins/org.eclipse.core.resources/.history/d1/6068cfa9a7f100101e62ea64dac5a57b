@@ -1,0 +1,21 @@
+package org.joonzis.security.domain;
+
+import java.util.Collection;
+
+import org.joonzis.domain.MemberVO;
+import org.springframework.security.core.GrantedAuthority;
+import org.springframework.security.core.userdetails.User;
+
+import lombok.Getter;
+
+@Getter
+public class CustomerUser extends User{
+	private MemberVO member;
+	
+	public CustomerUser(String username, String password, Collection<? extends GrantedAuthority> authorities) {
+		super(username, password, authorities);
+		
+	}
+
+	
+}

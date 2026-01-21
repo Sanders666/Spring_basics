@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="org.joonzis.mapper.BoardMapper">
+	<!-- 전체 데이터 가져오기 -->
+	<select id="getList" parameterType="org.joonzis.domain.Criteria" resultType="org.joonzis.domain.BoardVO">
+		<![CDATA[
+			SELECT bno, writer, title, regdate, replycnt
+			FROM
+				(SELECT ROWNUM rn, a.*
+				FROM
+					(SELECT bno, writer, title, regdate, replycnt FROM tbl_board ORDER BY bno DESC) a
+				WHERE ROWNUM <= #{pageNum} * #{amount})
+			WHERE rn > (#{pageNum}-1) * #{amount}
+		]]>
+	</select>
+	
+	<!-- 전체 게시글 수 가져오기 -->
+	<select id="getTotal" resultType="int">
+		SELECT COUNT(bno) FROM tbl_board	
+	</select>
+	
+		<!-- 
+		BoardServiceImpl의 register메소드에서 int bno = bvo.getBno();로 해도 0이나 null이 아니게 됨
+		
+		<insert id="insert" parameterType="org.joonzis.domain.BoardVO">
+		    <selectKey keyProperty="bno" resultType="int" order="BEFORE">
+		        SELECT seq_board.nextval FROM dual
+		    </selectKey>
+		
+		    INSERT INTO tbl_board (
+		        bno,
+		        title,
+		        content,
+		        writer,
+		        regdate,
+		        updatedate,
+		        viewcnt
+		    )
+		    VALUES (
+		        #{bno},
+		        #{title},
+		        #{content},
+		        #{writer},
+		        sysdate,
+		        sysdate,
+		        0
+		    )
+		</insert>
+	 -->
+	
+	
+	<!-- 데이터 삽입 -->
+	<insert id="insert" parameterType="org.joonzis.domain.BoardVO">
+		INSERT INTO tbl_board
+		 VALUES (
+		 	seq_board.nextval, 
+		 	#{title}, 
+		 	#{content}, 
+		 	#{writer}, 
+		 	sysdate, 
+		 	sysdate,
+		 	0
+		 )
+	</insert>
+	
+	<select id="getCurrBno" resultType="int"> 
+		SELECT seq_board.currval FROM dual 
+	</select>
+	
+	<!-- 기본키로 데이터 가져오기 -->
+	<select id="read" parameterType="int" resultType="org.joonzis.domain.BoardVO">
+		SELECT * FROM tbl_board WHERE bno=#{bno}
+	</select>
+	
+	<!-- 기본키로 데이터 삭제 -->
+	<delete id="delete" parameterType="int">
+		DELETE FROM tbl_board WHERE bno=#{bno}
+	</delete>
+	
+	<!-- 기본키로 제목, 내용, 작성자 변경 -->
+	<update id="update" parameterType="org.joonzis.domain.BoardVO">
+		UPDATE tbl_board SET title=#{title}, content=#{content}, writer=#{writer}, 
+		updatedate=sysdate WHERE bno=#{bno}
+	</update>
+	
+	<!-- 게시글에 달린 댓글의 갯수에 변화가 있을 때 replycnt를 변경 -->
+	<update id="updateReplyCnt">
+		UPDATE tbl_board SET replycnt = replycnt + #{amount} WHERE bno=#{bno}
+	</update>
+	
+</mapper>

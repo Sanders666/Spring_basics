@@ -1,0 +1,51 @@
+package org.joonzis.controller;
+
+import org.joonzis.domain.MemberVO;
+import org.joonzis.service.MemberService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import lombok.extern.log4j.Log4j;
+
+@Controller
+@Log4j
+@RequestMapping("/member")
+public class MemberController {
+
+    @Autowired
+    private PasswordEncoder passwordEncoder;
+
+    @Autowired
+    private MemberService memberService;
+
+    // 1️⃣ 회원가입 페이지 이동 (GET)
+    @GetMapping("/join")
+    public String joinForm() {
+        return "member/join"; // /WEB-INF/views/member/join.jsp
+    }
+
+    // 2️⃣ 회원가입 처리 (POST)
+    @PostMapping("/join")
+    public String join(MemberVO vo) {
+
+        log.info("회원가입 요청: " + vo);
+
+        String encodedPw = passwordEncoder.encode(vo.getUserPw());
+        vo.setUserPw(encodedPw);
+
+        memberService.join(vo);
+
+        return "redirect:/customLogin";
+    }
+    
+    @GetMapping("/member/checkId")
+    @ResponseBody
+    public boolean checkId(@RequestParam("userid") String userid) {
+        return memberService.isDuplicateId(userid);
+    }
+
+}

@@ -1,0 +1,8 @@
+package org.joonzis.service;
+
+public interface MemberService {
+	public interface MemberService {
+	    void join(MemberVO vo);
+	}
+
+}

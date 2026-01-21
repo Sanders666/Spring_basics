@@ -1,0 +1,10 @@
+package org.joonzis.controller;
+
+public class MemberController {
+
+	@GetMapping("/member/join")
+	public void join() {
+	    // /WEB-INF/views/member/join.jsp 로 이동
+	}
+
+}

@@ -1,0 +1,37 @@
+console.log("");
+
+document.addEventListener('DOMContentLoaded', function() {
+    const useridInput = document.querySelector('[name="userId"]');
+    const idCheckMsg = document.createElement('span'); // 메시지 표시 span 생성
+    useridInput.insertAdjacentElement('afterend', idCheckMsg); // input 바로 뒤에 추가
+
+    // 포커스가 벗어날 때 중복 체크
+    useridInput.addEventListener('blur', function() {
+        const userid = this.value.trim();
+        if (!userid) {
+            idCheckMsg.textContent = '';
+            return;
+        }
+
+        fetch(`/member/checkId?userid=${encodeURIComponent(userid)}`)
+            .then(res => {
+                if (!res.ok) throw new Error('네트워크 오류');
+                return res.json();
+            })
+            .then(data => {
+                // data = { duplicate: true/false } 형식
+                if(data.duplicate){
+                    idCheckMsg.textContent = '이미 존재하는 아이디입니다.';
+                    idCheckMsg.style.color = 'red';
+                } else {
+                    idCheckMsg.textContent = '사용 가능한 아이디입니다.';
+                    idCheckMsg.style.color = 'green';
+                }
+            })
+            .catch(err => {
+                console.error(err);
+                idCheckMsg.textContent = '체크 중 오류 발생';
+                idCheckMsg.style.color = 'orange';
+            });
+    });
+});

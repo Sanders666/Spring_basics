@@ -1,0 +1,66 @@
+/* 전체 페이지 기본 스타일 */
+body {
+  font-family: 'Segoe UI', 'Noto Sans KR', sans-serif;
+  background-color: #eef2f7;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 컨테이너 */
+.container {
+  background-color: #fff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  width: 360px;
+  text-align: center;
+}
+
+/* 제목 */
+.container h2 {
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* 입력 필드 */
+.container input[type="text"],
+.container input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.container input[type="text"]:focus,
+.container input[type="password"]:focus {
+  border-color: #5a8dee;
+  box-shadow: 0 0 8px rgba(90,141,238,0.3);
+  outline: none;
+}
+
+/* 버튼 */
+.container button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #5a8dee, #4a90e2);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.3s;
+}
+
+.container button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}

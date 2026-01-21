@@ -1,0 +1,26 @@
+package org.joonzis.service;
+
+import org.joonzis.domain.MemberVO;
+import org.joonzis.mapper.MemberMapper;
+import org.springframework.stereotype.Service;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class MemberServiceImpl implements MemberService {
+
+    private final MemberMapper memberMapper;
+
+    @Override
+    public void join(MemberVO vo) {
+        memberMapper.insertMember(vo);
+        memberMapper.insertAuth(vo.getUserId());
+    }
+    
+    @Override
+    public boolean isDuplicateId(String userid) {
+        return memberMapper.countByUserid(userid) > 0;
+    }
+}
+
