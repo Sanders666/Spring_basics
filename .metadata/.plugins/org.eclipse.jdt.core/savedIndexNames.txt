@@ -1,8 +1,0 @@
-INDEX VERSION 1.131+C:\dev\spring_space\.metadata\.plugins\org.eclipse.jdt.core
-3518578679.index
-1072674634.index
-2500543243.index
-4219827219.index
-3358509101.index
-92570519.index
-1963783962.index

@@ -1,5 +1,0 @@
-INDEX VERSION 1.4+C:\dev\spring_space\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
-4219827219.index
-2500543243.index
-92570519.index
-1072674634.index

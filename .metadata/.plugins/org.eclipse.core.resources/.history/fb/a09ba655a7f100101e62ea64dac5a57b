@@ -1,6 +1,0 @@
-package org.joonzis.security.domain;
-
-@Get
-public class CustomerUser extends User{
-	
-}
